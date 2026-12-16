@@ -18,4 +18,4 @@ the corresponding author and provide:
 All requests will be reviewed on a case-by-case basis.
 Data access may be subject to a Data Use Agreement (DUA).
 
-**Contact:** [Your Email Address]
+**Contact:** het.psych.ad.cn
